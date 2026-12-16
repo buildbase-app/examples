@@ -144,4 +144,4 @@ Based on [ixartz/Next-js-Boilerplate](https://github.com/ixartz/Next-js-Boilerpl
 
 ## Credits and licences
 
-The adapted examples keep their upstream licence and copyright notice in their folder (Apache-2.0 examples also carry a NOTICE), name the commit they are based on, and mark every file they change. Star counts were checked on 24 September 2026. Our own code is [MIT](LICENSE).
+The adapted examples keep their upstream licence and copyright notice in their folder (Apache-2.0 examples also carry a NOTICE), name the commit they are based on, and mark every file they change. Star counts were checked on 24 September 2026. Our own code is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md): free for personal, hobby, study and other noncommercial use, while any commercial use needs a commercial license from Jagodana LLC ([jagodana.com](https://jagodana.com)). Copies must keep the `Required Notice:` lines in [NOTICE](NOTICE). BuildBase and its logo are trademarks of Jagodana LLC and are not licensed.
